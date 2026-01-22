@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postbook</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <h1>Postbook</h1>
+    <hr style="border: none; height: 3px; background-color: black;">
+    <% for(let post of posts){ %>
+        <div>
+            <h3 class="user">@<%= post.username %>
+            </h3>
+            <p class="content">
+                <%= post.content %>
+            </p>
+            <img class="image" src="<%= post.image %>" alt="">
+            <br>
+            <a href="/posts/<%= post.id %>">view details</a>
+            <a href="/posts/<%= post.id %>/new">edit post</a>
+            <hr>
+        </div>
+        <% } %>
+        <a href="http://localhost:3000/posts/new">Create post</a>
+        
+</body>
+
+</html>

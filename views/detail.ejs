@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post <details></details></title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Your Post</h1>
+    <div>
+        <p>post id:<%= post.id %></p>
+        <h3 class="user">User: @<%= post.username %></h3>
+        <p><%= post.content %></p>
+        <img class="image" src="<%= post.image %>" alt="">;
+    </div>
+</body>
+</html>
