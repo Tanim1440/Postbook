@@ -8,7 +8,7 @@
     <link rel="stylesheet" href="/style.css">
 </head>
 
-<body>
+<body class="body">
     <h1>Postbook</h1>
     <hr style="border: none; height: 3px; background-color: black;">
     <% for(let post of posts){ %>
@@ -20,12 +20,15 @@
             </p>
             <img class="image" src="<%= post.image %>" alt="">
             <br>
-            <a href="/posts/<%= post.id %>">view details</a>
-            <a href="/posts/<%= post.id %>/new">edit post</a>
+            <a class="anchor" href="/posts/<%= post.id %>">view details</a>
+            <button class="special-btn"><a class="abtn" href="/posts/<%= post.id %>/new">edit post</a></button>
+            <form method="post" action="/posts/<%= post.id %>?_method=Delete">
+                <button class="main-btn">Delete post</button>
+            </form>
             <hr>
         </div>
         <% } %>
-        <a href="http://localhost:3000/posts/new">Create post</a>
+        <button class="special-btn"><a class="abtn" href="http://localhost:3000/posts/new">Create post</a></button>
         
 </body>
 

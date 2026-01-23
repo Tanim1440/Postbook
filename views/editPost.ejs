@@ -4,15 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit post</title>
+    <link rel="stylesheet" href="/style.css">
 </head>
-<body>
+<body class="body">
     <h1>Edit your post</h1>
     <h3>@<%= post.username %></h3>
     <form method="post" action="/posts/<%= post.id %>?_method=patch">
-    <textarea rows="10" cols="35" name="content" ><%= post.content %></textarea>
-    <textarea rows="5" cols="35" name="image" id=""><%= post.image %></textarea>
-    <img src="<%= post.image %>" alt="">
-    <button>Update</button>
+        <p>Content:</p>
+    <textarea rows="10" cols="90" name="content" ><%= post.content %></textarea>
+    <p>Image link:</p>
+    <textarea rows="5" cols="50" name="image" id=""><%= post.image %></textarea>
+    <img class="image" src="<%= post.image %>" alt=""><br><br>
+    <button class="main-btn">Update</button>
     </form>
 </body>
 </html>
